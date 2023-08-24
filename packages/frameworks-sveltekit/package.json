@@ -17,15 +17,15 @@
   "author": "Thang Huu Vu <hi@thvu.dev>",
   "contributors": [
     "Thang Huu Vu <hi@thvu.dev>",
-    "Balázs Orbán <info@balazsorban.com>",
+    "Bal\u00e1zs Orb\u00e1n <info@balazsorban.com>",
     "Nico Domino <yo@ndo.dev>",
     "Lluis Agusti <hi@llu.lu>",
     "Iain Collins <me@iaincollins.com>"
   ],
   "scripts": {
-    "dev": "svelte-package -w",
+    "dev": "node init && svelte-package -w",
     "clean": "rm -rf client.* index.* package",
-    "build": "pnpm clean && pnpm check && svelte-package && node ./scripts/postbuild.js && rm -rf package",
+    "build": "node init && pnpm clean && pnpm check && svelte-package && node ./scripts/postbuild.js && rm -rf package",
     "preview": "vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
@@ -40,7 +40,7 @@
     "svelte": "^3.54.0",
     "svelte-check": "^2.9.2",
     "tslib": "^2.4.1",
-    "typescript": "^4.9.3",
+    "typescript": "5.2.2",
     "vite": "^4.0.5",
     "vitest": "^0.25.3"
   },

@@ -37,8 +37,8 @@
     "access": "public"
   },
   "scripts": {
-    "dev": "tsc -w",
-    "build": "tsc",
+    "dev": "node init && tsc -w",
+    "build": "node init && tsc",
     "test": "firebase emulators:exec --only firestore --project next-auth-test 'jest -c tests/jest.config.js'"
   },
   "dependencies": {

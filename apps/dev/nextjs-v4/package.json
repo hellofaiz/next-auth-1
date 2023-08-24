@@ -5,12 +5,12 @@
   "private": true,
   "scripts": {
     "clean": "rm -rf .next",
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "lint": "next lint",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "email": "fake-smtp-server",
-    "start:email": "pnpm email"
+    "start:email": "node init && pnpm email"
   },
   "license": "ISC",
   "dependencies": {

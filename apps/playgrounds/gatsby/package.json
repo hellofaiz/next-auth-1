@@ -2,10 +2,10 @@
   "name": "next-auth-gatsby",
   "private": true,
   "scripts": {
-    "build": "gatsby build",
-    "dev": "gatsby develop --port 3000",
-    "dev:local": "vercel dev",
-    "start": "npm run develop",
+    "build": "node init && gatsby build",
+    "dev": "node init && gatsby develop --port 3000",
+    "dev:local": "node init && vercel dev",
+    "start": "node init && npm run develop",
     "serve": "gatsby serve",
     "clean": "gatsby clean"
   },

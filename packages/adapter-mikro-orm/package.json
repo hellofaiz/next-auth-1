@@ -9,7 +9,7 @@
   },
   "author": "Jonas Strassel <info@jonas-strassel.de>",
   "contributors": [
-    "Balázs Orbán <info@balazsorban.com>"
+    "Bal\u00e1zs Orb\u00e1n <info@balazsorban.com>"
   ],
   "type": "module",
   "types": "./index.d.ts",
@@ -38,7 +38,7 @@
   },
   "scripts": {
     "test": "jest --runInBand",
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "peerDependencies": {
     "@mikro-orm/core": "^5"

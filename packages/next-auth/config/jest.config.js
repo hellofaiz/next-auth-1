@@ -40,4 +40,4 @@ module.exports = {
   coverageDirectory: "../coverage",
   coverageReporters: ["html", "text-summary"],
   collectCoverageFrom: ["src/**/*.(js|jsx|ts|tsx)"],
-}
+};

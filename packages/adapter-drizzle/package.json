@@ -41,8 +41,8 @@
     "test:mysql": "pnpm clean && ./tests/mysql/test.sh",
     "test:sqlite": "pnpm clean && ./tests/sqlite/test.sh",
     "test:pg": "pnpm clean && ./tests/pg/test.sh",
-    "build": "tsc",
-    "dev": "drizzle-kit generate:mysql --schema=src/schema.ts --out=.drizzle && tsc -w"
+    "build": "node init && tsc",
+    "dev": "node init && drizzle-kit generate:mysql --schema=src/schema.ts --out=.drizzle && tsc -w"
   },
   "dependencies": {
     "@auth/core": "workspace:*"

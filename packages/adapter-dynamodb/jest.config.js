@@ -10,4 +10,4 @@ module.exports = {
   // coverageProvider: "v8",
   // A preset that is used as a base for Jest's configuration
   preset: "@shelf/jest-dynamodb",
-}
+};

@@ -8,4 +8,4 @@ export default {
     url: testURL
   },
   rootDir: ".."
-}
+};

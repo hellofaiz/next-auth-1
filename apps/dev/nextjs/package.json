@@ -5,11 +5,11 @@
   "private": true,
   "scripts": {
     "clean": "rm -rf .next",
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "email": "fake-smtp-server",
-    "start:email": "pnpm email",
+    "start:email": "node init && pnpm email",
     "e2e": "pnpm dlx playwright test"
   },
   "license": "ISC",
